@@ -530,9 +530,12 @@ What building this demonstrates:
 - Deliberate scope control — the list of things *not* built ([§4](#4-what-i-deliberately-left-out))
   is as considered as the list of things that were
 
-## 30. License
+## License
 
-No license has been selected for this project yet. Until one is added
-(e.g. MIT is a common, permissive choice for a portfolio project), treat
-this repository as "all rights reserved" by default — no `LICENSE` file is
-included, since one shouldn't be claimed without actually being added.
+MIT License © 2026
+
+---
+
+## Author
+
+- GitHub: [Ibrahim Amjad](https://github.com/ibrahim-amjad764)
