@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "@fontsource-variable/space-grotesk";
+@import "./aurora.css";
 
 /* Class-based dark mode: toggled by ThemeToggle, applied to <html>. */
 @custom-variant dark (&:where(.dark, .dark *));
